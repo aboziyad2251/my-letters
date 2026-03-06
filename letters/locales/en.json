@@ -1,0 +1,69 @@
+{
+    "app": {
+        "name": "Tech-arja Letters",
+        "tagline": "Create Professional Letters with Ease"
+    },
+    "nav": {
+        "home": "Home",
+        "templates": "Templates",
+        "myLetters": "My Letters",
+        "settings": "Settings",
+        "logout": "Logout"
+    },
+    "auth": {
+        "login": "Login",
+        "register": "Register",
+        "email": "Email",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "forgotPassword": "Forgot Password?",
+        "noAccount": "Don't have an account?",
+        "haveAccount": "Already have an account?",
+        "signUp": "Sign Up",
+        "signIn": "Sign In"
+    },
+    "categories": {
+        "professional": "Professional",
+        "hr": "HR & Employment",
+        "business": "Business",
+        "legal": "Legal",
+        "personal": "Personal"
+    },
+    "templates": {
+        "browse": "Browse Templates",
+        "select": "Select a Template",
+        "generate": "Generate Letter"
+    },
+    "letter": {
+        "title": "Letter Title",
+        "preview": "Preview",
+        "generate": "Generate",
+        "save": "Save",
+        "download": "Download PDF",
+        "edit": "Edit",
+        "delete": "Delete"
+    },
+    "profile": {
+        "title": "Profile Settings",
+        "personalInfo": "Personal Information (Optional)",
+        "name": "Full Name",
+        "civilId": "Civil ID / National ID",
+        "dob": "Date of Birth",
+        "country": "Country",
+        "nationality": "Nationality",
+        "signature": "Electronic Signature",
+        "uploadSignature": "Upload Signature",
+        "removeSignature": "Remove Signature",
+        "noSignature": "No signature uploaded",
+        "saveProfile": "Save Profile"
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "success": "Success",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "search": "Search",
+        "filter": "Filter"
+    }
+}

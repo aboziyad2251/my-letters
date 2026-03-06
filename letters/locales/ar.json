@@ -1,0 +1,69 @@
+{
+    "app": {
+        "name": "Tech-arja Letters",
+        "tagline": "إنشاء رسائل احترافية بسهولة"
+    },
+    "nav": {
+        "home": "الرئيسية",
+        "templates": "القوالب",
+        "myLetters": "رسائلي",
+        "settings": "الإعدادات",
+        "logout": "تسجيل الخروج"
+    },
+    "auth": {
+        "login": "تسجيل الدخول",
+        "register": "إنشاء حساب",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة المرور",
+        "confirmPassword": "تأكيد كلمة المرور",
+        "forgotPassword": "نسيت كلمة المرور؟",
+        "noAccount": "ليس لديك حساب؟",
+        "haveAccount": "لديك حساب؟",
+        "signUp": "تسجيل",
+        "signIn": "دخول"
+    },
+    "categories": {
+        "professional": "مهنية",
+        "hr": "الموارد البشرية",
+        "business": "أعمال",
+        "legal": "قانونية",
+        "personal": "شخصية"
+    },
+    "templates": {
+        "browse": "تصفح القوالب",
+        "select": "اختر قالباً",
+        "generate": "إنشاء رسالة"
+    },
+    "letter": {
+        "title": "عنوان الرسالة",
+        "preview": "معاينة",
+        "generate": "إنشاء",
+        "save": "حفظ",
+        "download": "تحميل PDF",
+        "edit": "تعديل",
+        "delete": "حذف"
+    },
+    "profile": {
+        "title": "إعدادات الملف الشخصي",
+        "personalInfo": "المعلومات الشخصية (اختيارية)",
+        "name": "الاسم الكامل",
+        "civilId": "الرقم المدني / الهوية الوطنية",
+        "dob": "تاريخ الميلاد",
+        "country": "البلد",
+        "nationality": "الجنسية",
+        "signature": "التوقيع الإلكتروني",
+        "uploadSignature": "رفع التوقيع",
+        "removeSignature": "إزالة التوقيع",
+        "noSignature": "لم يتم رفع توقيع",
+        "saveProfile": "حفظ الملف الشخصي"
+    },
+    "common": {
+        "loading": "جاري التحميل...",
+        "error": "حدث خطأ",
+        "success": "تم بنجاح",
+        "cancel": "إلغاء",
+        "confirm": "تأكيد",
+        "search": "بحث",
+        "filter": "تصفية"
+    }
+}
